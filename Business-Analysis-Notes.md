@@ -1,5 +1,5 @@
 # Business Requirements Specification (BRS)
-
+BRS - Defines the stakeholders' or business's rationale and high-level requirements for developing a new system or changing an existing system and defines the business rules of the usage of the system. 
 
 # Reading Notes
 
