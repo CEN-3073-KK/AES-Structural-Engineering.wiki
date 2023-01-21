@@ -21,3 +21,7 @@ BRS - Defines and documents the stakeholders' or business's rationale and high-l
 
 
 # My Business Analysis
+
+
+
+My methods for gathering information are thorough and detailed. I have a personal library and files of resources, research, and notes. I break down and annotate my readings and resources so well that my colleagues usually ask for or refer to my notes. I am very analog with my notes, I like pen and paper because it is the most efficient way for me to be debriefed on new information. However, it doesn't stop me from using online resources, online notes, and other note-taking methods. If possible, I use resources while note-taking. I have worked in an office space before and have been taught business etiquette and methods for note-taking when meeting with clients and how to break down lingo and laymen's terms into requirements. I am extremely adaptable because I worked and volunteered in many fields and different environments. My engineering and sciences background is broad, ranging from civil, structural, and mechanical engineering to forensic studies, chemistry, physics, biology to programming, and software engineering. I am also on the FGCU's Dean's list which is based on placement detailing the top 15%.
