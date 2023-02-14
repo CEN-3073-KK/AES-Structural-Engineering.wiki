@@ -1,6 +1,6 @@
 one describing what each of the 3 (sketch, low, medium/high) fidelity wireframes are used for and how this helps with planning.
 
-The sketch fidelity of the wireframe helps show what the vague idea of it would look like on the website on paper. This helps explain the client's idea or draw-out interactions and what the orientation of the website, webpage, and UI would be. This also helps generate better detail further down the project timeline. 
+The sketch fidelity of the wireframe helps show what the vague idea of it would look like on the website on paper. This helps explain the client's idea or draw-out interactions and what the orientation of the website, webpage, and UI would be. This also helps generate better detail further down the project timeline. The low fidelity is adding more detail and more detailed ideas to the sketch. This means that the sketch is closer to a true wireframe. This shows the expanded ideas or different versions of a website or UI. The medium/high fidelity means that the website or UI is close to being completed and it is reduced to the accepted ideas and one accepted version. This is to show the final look or the last draft of the design to be verified or validated. 
 
 one describing the process you took to create your diagram.
 
