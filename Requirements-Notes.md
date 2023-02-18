@@ -4,11 +4,14 @@
 A product requirement is a constraint or need on the **software (product)** itself. 
 
 A process requirement is constraint on the **project or development** of software
+
+Notes from:(SWEBOK 1.2)
 ## Functional and Nonfunctional Requirements
 A functional requirement describes what the system's features or what is the system capable to do for the user.
 
 A non-functional requirement is a constraint on the quantitative quality of a feature of a system or the system as a whole.
 
+Notes from:(SWEBOK 1.3)
 ## Requirements Construct
 * A practice that helps with requirement validation with stakeholders and that requirements are accurate to what the stakeholders need.
 
@@ -24,6 +27,7 @@ A non-functional requirement is a constraint on the quantitative quality of a fe
 
 * Use cases, condition-action tables, user stories from agile and other agile formulations and methods, and scenario forms are different ways of capturing req.
 
+Notes from: 29148-2018 5.2.4
 ## Characteristics of individual requirements
 
 Each stakeholder, system, and system element requirement must have the following characteristics:
@@ -46,6 +50,7 @@ Each stakeholder, system, and system element requirement must have the following
 
 * Conforming: "The individual items **conform to an approved standard template and style** for writing requirements when applicable".
 
+Notes from: 29148-2018 5.2.5
 ## Requirements language criteria
 
 it is important to follow certain considerations to produce "well-formed requirements that embody the [desired] characteristics".
@@ -76,6 +81,7 @@ Vague and general terms should be avoided in requirements, as they can be diffic
 
 Definitions should be included as declarative statements and not as requirements.
 
+Notes from: 29148-2018 5.2.7
 ## Requirements attributes
 To assist in requirements analysis, requirements should have attributes associated with them in the selected requirements repository.
 
@@ -113,6 +119,7 @@ requirements type attribute:
 
 The 'ilities' in quality requirements should be identified prior to initiating the requirements activities and should be tailored to the system(s) being developed.
 
+Notes from: 29148-2018 5.2.8
 # Sample Requirement Statement
 Project: VR CSGO SURFING(reinventing the surfboard):
 
