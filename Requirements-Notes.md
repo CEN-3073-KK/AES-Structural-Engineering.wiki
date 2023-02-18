@@ -5,13 +5,13 @@ A product requirement is a constraint or need on the **software (product)** itse
 
 A process requirement is constraint on the **project or development** of software
 
-Notes from:(SWEBOK 1.2)
+Notes from:_(SWEBOK 1.2)_
 ## Functional and Nonfunctional Requirements
 A functional requirement describes what the system's features or what is the system capable to do for the user.
 
 A non-functional requirement is a constraint on the quantitative quality of a feature of a system or the system as a whole.
 
-Notes from:(SWEBOK 1.3)
+Notes from:_(SWEBOK 1.3)_
 ## Requirements Construct
 * A practice that helps with requirement validation with stakeholders and that requirements are accurate to what the stakeholders need.
 
@@ -27,7 +27,7 @@ Notes from:(SWEBOK 1.3)
 
 * Use cases, condition-action tables, user stories from agile and other agile formulations and methods, and scenario forms are different ways of capturing req.
 
-Notes from: 29148-2018 5.2.4
+Notes from: _29148-2018 5.2.4_
 ## Characteristics of individual requirements
 
 Each stakeholder, system, and system element requirement must have the following characteristics:
@@ -50,7 +50,7 @@ Each stakeholder, system, and system element requirement must have the following
 
 * Conforming: "The individual items **conform to an approved standard template and style** for writing requirements when applicable".
 
-Notes from: 29148-2018 5.2.5
+Notes from: _29148-2018 5.2.5_
 ## Requirements language criteria
 
 it is important to follow certain considerations to produce "well-formed requirements that embody the [desired] characteristics".
@@ -81,7 +81,7 @@ Vague and general terms should be avoided in requirements, as they can be diffic
 
 Definitions should be included as declarative statements and not as requirements.
 
-Notes from: 29148-2018 5.2.7
+Notes from: _29148-2018 5.2.7_
 ## Requirements attributes
 To assist in requirements analysis, requirements should have attributes associated with them in the selected requirements repository.
 
@@ -119,7 +119,7 @@ requirements type attribute:
 
 The 'ilities' in quality requirements should be identified prior to initiating the requirements activities and should be tailored to the system(s) being developed.
 
-Notes from: 29148-2018 5.2.8
+Notes from: _29148-2018 5.2.8_
 # Sample Requirement Statement
 Project: VR CSGO SURFING(reinventing the surfboard):
 
