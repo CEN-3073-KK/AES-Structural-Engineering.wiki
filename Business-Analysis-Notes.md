@@ -44,3 +44,5 @@ The target demographic for people with those qualities are recent college gradua
 The age demographic is 22 - 60. (Our newest hire is an older gentleman)
 
 Improving the website will give other company branches more recognition.
+
+This rule comes from contracts or explicit instructions given by the U.S Department of Defense (DOD) who has classified information and security programs to protect sensitive information relating to military buildings which include building plans or designs that can reveal classified information. To complete this rule we should only use images and media that comply to the contracts and explicit instruction by using images of military buildings that are publicly known and that does not reveal classified information or information that is not allowed to be disclosed.
