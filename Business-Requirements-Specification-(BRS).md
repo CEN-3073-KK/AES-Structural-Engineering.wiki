@@ -128,10 +128,10 @@ ii.	Hiring information, especially when there is a hiring campaign underway, wil
 
 ## Information environment
 
-AES uses Squarespace to host the website content and all of our portfolio that we want to share online. Additional content is stored within several systems in-house at AES, including Deltek Vantagepoint, Microsoft 365 Office, and local/cloud storage through a server where our company stores both technical business information. This information is exported when the website needs to be adapted or altered, or when more information needs to be added.
+AES uses Squarespace to host the website content and all of our portfolios that we want to share online. Additional content is stored within several systems in-house at AES, including Deltek Vantagepoint, Microsoft 365 Office, and local/cloud storage through a server where our company stores both technical and business information. This information is exported when the website needs to be adapted or altered, or when more information needs to be added.
 
  
-AES doesn’t track employees in any way, though they are required to input time and expenses for project and marketing related activities within Deltek Vantagepoint.
+AES doesn’t track employees in any way, though they are required to input time and expenses for the project and marketing-related activities within Deltek Vantagepoint.
 
 # 4. Business operational requirements
 ## Business processes
@@ -161,32 +161,32 @@ a.	The structures relevant can be found for both Positions and Locations on http
 ## Preliminary operational concept
 
 ### operational policies and constraints;
-The career page will allow users to access an application page based on the open positions shown. The career page will have updated content to entice users, provide an application page link to unique application based on the open position selected, and redirect back to the career page. The prospective employees will be providing the data in the improved application and the employers can judge canidates 50% faster than before the improvement. 
+The career page will allow users to access an application page based on the open positions shown. The career page will have updated content to entice users, provide an application page link to a unique application based on the open position selected, and redirect back to the career page. The prospective employees will be providing the data in the improved application and the employers can judge candidates 50% faster than before the improvement. 
 
 ### description of the proposed system;
-The career page will have updated content to entice users, provide an application page link to unique application based on the open position selected, and redirect back to the career page.
+The career page will have updated content to entice users, provide an application page link to a unique application based on the open position selected, and redirect back to the career page.
 
-The proposed system is an update to the website that will update the career and application page with more informational content, designs, and improved paths to webpages. The proposed system will update the content about specific company branches and will consolodate it all into dedicated webpages.
+The proposed system is an update to the website that will update the career and application page with more informational content, designs, and improved paths to web pages. The proposed system will update the content about specific company branches and will consolidate it all into dedicated web pages.
 
 ### modes of system operation;
 
 The company is a firm that makes projects and produces products in the form of structural blueprints and consultations.
 
-The software product's mode will be for marketing and  
+The software product's mode will be for marketing, recruitment, and user service.
 
 ### user classes and other involved personnel
-The prospective employees will be providing the data in the improved application. The employers and marketing can judge canidates and accept or reject their application with an email back to the canidate.Human resources will be answering and fowarding emails, texts, calls from users, and message and modifications from the system. 
+The prospective employees will be providing the data in the improved application. Employers and marketing can judge candidates and accept or reject their applications with an email back to the candidate. Human resources will be answering and forwarding emails, texts, calls from users, and messages and modifications from the system. 
 
 ### support environment.
-The support that the system will receive is the human resource department answering email, texts, calls from users, and messages and notifications from the system.
+The support that the system will receive is the human resource department answering emails, texts, calls from users, and messages and notifications from the system.
 
-Employers can judge canidates and accept or reject their application with an email back to the canidate.
+Employers can judge candidates and accept or reject their applications with an email back to the candidate.
 
 ## Preliminary operational scenarios
 
-Senario 1: User clicks on a link to go to the application for the open drafting position, the user fill out their contact information, general application questions, and applications questions unique to the role of the open job position.
+Scenario 1: The user clicks on a link to go to the application for the open drafting position, and the user fills out their contact information, general application questions, and application questions unique to the role of the open job position.
 
-Senario 2:
+Scenario 2:
 
 # 6. Other preliminary life-cycle concepts
 
