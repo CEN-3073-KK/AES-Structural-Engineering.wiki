@@ -210,12 +210,7 @@ The requirements for the system will be acquired by elicitation and meetings fro
 ## Preliminary deployment concept
 The product manager and a representative from the C-suite will verify the requirements of the system. The product manager will verify the solution by seeing a prototype demonstration of the solution with all the user scenarios and test cases. Then the C-suite will then further validate the solution by seeing another demonstration of the solution that shows the efficiency and the resulting output of the solution. These wireframes will be verified by eliminating the target demographic base of users, product managers, and finally the C-suite. 
 
-The solution would be delivered as an update to the website that would be a seamless swap out of the old webpages updated one, the new webpages will be connected by adding navigation and redirects to include those websites in the directory path while archiving the old design, code, and other unused assets. The ITS will be responsible for implementing the final product and archivin
-[AES-wireframe-cataloge page 2.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876882/AES-wireframe-cataloge.page.2.pdf)
-[AES-wireframe-cataloge page 1.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876883/AES-wireframe-cataloge.page.1.pdf)
-[AES-wireframe-cataloge page 4.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876884/AES-wireframe-cataloge.page.4.pdf)
-[AES-wireframe-cataloge page 3.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876885/AES-wireframe-cataloge.page.3.pdf)
-g the legacy design and forms. The product will be verified by the company executive leadership or by a senior employee of the company. 
+The solution would be delivered as an update to the website that would be a seamless swap out of the old webpages updated one, the new webpages will be connected by adding navigation and redirects to include those websites in the directory path while archiving the old design, code, and other unused assets. The ITS will be responsible for implementing the final product and archiving the legacy design and forms. The product will be verified by the company executive leadership or by a senior employee of the company. 
 
 The product would be introduced as a new career page and new online applications. The business will announce this update to the public via a news article on the company website. The business will announce the update as well in the next career fair they attend.
 
@@ -236,9 +231,13 @@ The project implementation should take no more than a month and should be finish
 AES - Atlantic Engineering Services
 
 # Wire Frames
-[AES-wireframe-cataloge page 2.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876882/AES-wireframe-cataloge.page.2.pdf)
-[AES-wireframe-cataloge page 1.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876883/AES-wireframe-cataloge.page.1.pdf)
-[AES-wireframe-cataloge page 4.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876884/AES-wireframe-cataloge.page.4.pdf)
-[AES-wireframe-cataloge page 3.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876885/AES-wireframe-cataloge.page.3.pdf)
+
+[AES-wireframe-cataloge---Wireframe-cc-Premium1676349409.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876908/AES-wireframe-cataloge---Wireframe-cc-Premium1676349409.pdf)
+
+[AES-wireframe-path.2.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876909/AES-wireframe-path.2.pdf)
+
 # Sample Business Analysis Questions
+
+How many simultaneous users do you expect on average?
+
 
