@@ -205,20 +205,25 @@ Scenario 2: The C-suit makes a decision and replies back to the candidate from a
 # 6. Other preliminary life-cycle concepts
 
 ## Preliminary acquisition concept
-The requirements to the system will be acquired by elicitation and meetings from a representative of the C-suite. Further features will be elicitated from the targeted demographic base of users. The new designs will be displayed as wireframes, these wireframe designs will be elicitated by the target demographic base of users, the product manager, and the C-Suite. Stakeholder engagement will be controlled by constant elicitation and meeting that are similar in style to agile concepts. The production and verification requirements would be acquired by the product manager and the C-suite.
+The requirements for the system will be acquired by elicitation and meetings from a representative of the C-suite. Further features will be elicitated from the targeted demographic base of users. The new designs will be displayed as wireframes, these wireframe designs will be elicitated by the target demographic base of users, the product manager, and the C-Suite. Stakeholder engagement will be controlled by constant elicitation and meeting that are similar in style to agile concepts. The production and verification requirements would be acquired by the product manager and the C-suite.
 
 ## Preliminary deployment concept
 The product manager and a representative from the C-suite will verify the requirements of the system. The product manager will verify the solution by seeing a prototype demonstration of the solution with all the user scenarios and test cases. Then the C-suite will then further validate the solution by seeing another demonstration of the solution that shows the efficiency and the resulting output of the solution. These wireframes will be verified by eliminating the target demographic base of users, product managers, and finally the C-suite. 
 
-The solution would be delivered as an update to the website that would be a seamless swap out of the old webpages updated one, the new webpages will be connected by adding navigation and redirects to include those websites in the directory path while archiving the old design, code, and other unused assets. The ITS will be responsible for implementing the final product and archiving the legacy design and forms. The product will be verified by the company executive leadership or by a senior employee of the company. 
+The solution would be delivered as an update to the website that would be a seamless swap out of the old webpages updated one, the new webpages will be connected by adding navigation and redirects to include those websites in the directory path while archiving the old design, code, and other unused assets. The ITS will be responsible for implementing the final product and archivin
+[AES-wireframe-cataloge page 2.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876882/AES-wireframe-cataloge.page.2.pdf)
+[AES-wireframe-cataloge page 1.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876883/AES-wireframe-cataloge.page.1.pdf)
+[AES-wireframe-cataloge page 4.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876884/AES-wireframe-cataloge.page.4.pdf)
+[AES-wireframe-cataloge page 3.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876885/AES-wireframe-cataloge.page.3.pdf)
+g the legacy design and forms. The product will be verified by the company executive leadership or by a senior employee of the company. 
 
 The product would be introduced as a new career page and new online applications. The business will announce this update to the public via a news article on the company website. The business will announce the update as well in the next career fair they attend.
 
 ## Preliminary support concept
-The support that is necessary for the product after release would be from the ITS and human resources teams to maintain, preserve, and run the webpage. The ITS would be providing maintenance by maintaining the webpages and website by maintaining the server running the webpage and updating the content and items. ITS would also be training human resources to use the new system. Human resources will be operating the page, receiving emails, and calls from the system by the users. 
+The support that is necessary for the product after release would be from the ITS and human resources teams to maintain, preserve, and run the webpage. The ITS would be providing maintenance by maintaining the webpages and website by maintaining the server running the webpage and updating the content and items. ITS would also be training human resources to use the new system. Human resources will be operating the page, receiving emails, and calls from the system from the users. 
 
 ## Preliminary retirement concept
-To retire the system is to either update to a better system or completely change the system altogether. When being retired, the designs, code, and retired systems would be archived and logged as "Legacy assets". The systems will redirect their links to the updated or new webpages, or websites.
+To retire the system is to either update it to a better system or completely change the system altogether. When being retired, the designs, code, and retired systems would be archived and logged as "Legacy assets". The systems will redirect their links to the updated or new web pages, or websites.
 
 # 7. Project Constraints
 The project shall consist of a development team of no more than 3 members. 
@@ -229,7 +234,11 @@ The project implementation should take no more than a month and should be finish
 
 ## Acronyms and abbreviations
 AES - Atlantic Engineering Services
-# Wire Frames
 
+# Wire Frames
+[AES-wireframe-cataloge page 2.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876882/AES-wireframe-cataloge.page.2.pdf)
+[AES-wireframe-cataloge page 1.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876883/AES-wireframe-cataloge.page.1.pdf)
+[AES-wireframe-cataloge page 4.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876884/AES-wireframe-cataloge.page.4.pdf)
+[AES-wireframe-cataloge page 3.pdf](https://github.com/CEN-3073-KK/AES-Structural-Engineering/files/10876885/AES-wireframe-cataloge.page.3.pdf)
 # Sample Business Analysis Questions
 
