@@ -21,8 +21,12 @@ The primary business objectives of this project are:
 The aespj.com website update will improve hiring strategies, including application analytics, advertising, and showing requirements for the position. 
 
 # Key Resources
-
-
+* SWEBOK Ch. 1
+* ISO/IEC/IEEE 29148:2018 - Systems and Software Engineering -- Life Cycle Processes --Requirements Engineering. IEEE. 
+* The Mitre Corporation. https://www.mitre.org/sites/default/files/publications/se-guide-book-interactive.pdf. 
+* “Stakeholder Needs Definition.” Guide to the System Engineering Body of Knowledge, https://sebokwiki.org/wiki/Stakeholder_Needs_Definition. 
+* Software Requirements 3rd Ed by Karl Wieger and Joy Beatty
+* Thayer, Richard H., and Merlin Dorfman. System and Software Requirements Engineering. IEEE Computer Society Press, 1994.: Ch1 Section III and IV pages 12-19
 
 # Content
 1. Introduction
@@ -43,16 +47,16 @@ The aespj.com website update will improve hiring strategies, including applicati
 
 # 1. Introduction
 ## Business purpose
-The Jacksonville branch for Atlantic Engineering Services needs more employees to take on more projects and to better divide up the work load. The issue is that there is a low amount of job applicants for the company to pick from. The company website does not entice or attract any prospective employees because of a lack of detail and content in the career page and about the branches of the company. The proposed system will improve the content and presentation of the career page and about the branches of the company.
+The Jacksonville branch of Atlantic Engineering Services needs more employees to take on more projects and to better divide up the workload. The issue is that there is a low amount of job applicants for the company to pick from. The company website does not entice or attract any prospective employees because of a lack of detail and content on the career page and about the branches of the company. The proposed system will improve the content and presentation of the career page and the branches of the company.
 
 ## Business scope
-The business domain that Atlantic Engineering Services is considered as is a structural engineering firm. The company inspects buildings for to see if the structural code it up to date and to see if there is no damage or violation, they restore buldings, climb buildings, and structurally design them as well as inspect process. What part of their business is being changed is how they represent themselves to customers and potential employees which affect their work load, manpower, and their reputation up-front. This would also affect the work load of human resources and the ITS team.
+The business domain that Atlantic Engineering Services is considered is a structural engineering firm. The company inspects buildings to see if the structural code is up to date and to see if there is no damage or violation, they restore buildings, climb buildings, and structurally design them as well as inspect processes. What part of their business is being changed is how they represent themselves to customers and potential employees which affects their workload, manpower, and their reputation up-front. This would also affect the workload of human resources and the ITS team.
 
 ## Overview
 
-The internal Divisions are as Follows:
+The internal Divisions are as follows:
 
-a.	Principals : The principals are responsible for solicitating new projects and overall management of the company.
+a.	Principals: The principals are responsible for soliciting new projects and overall management of the company.
 
 b.	Senior Project Engineers: Senior engineers also solicit new projects and are responsible for overseeing the project engineers.
 
@@ -66,7 +70,7 @@ e.	Technicians: Technicians model the projects laying the design provided by the
 
 * Structural engineering: The branch of engineering that deals with the design and analysis of structures, they use mathematic calculations to simulate and determine the stability and strength of structure for consultation for building codes, damage, and renovations or ensuring the building can withstand forces that they are naturally subjected to.
 
-* Civil engineering: The branch of engineering that deals with the design, construction, and maintenance of the built environment. Works with structural engineer to ensure stability and strength of the structure.
+* Civil engineering: The branch of engineering that deals with the design, construction, and maintenance of the built environment. Works with structural engineers to ensure the stability and strength of the structure.
 
 * Construction engineering: The branch of engineering that focuses on the planning, design, and management of construction projects. Works with the structural engineer to ensure the product meets the standards of the project constraints.
 
@@ -94,7 +98,7 @@ Employee:
 
 * Employees (staff engineers and Technicians).  These employees although not responsible for business expansion are encouraged to bring ideas and potential clients to the upper management. 
 
-All employees are encouraged to expand their Horizons.  Marketing, the pursuit of new projects and clients is not solely the responsibility of senior management.  Younger employees are encouraged to help in business development.
+All employees are encouraged to expand their Horizons.  Marketing and the pursuit of new projects and clients are not solely the responsibility of senior management.  Younger employees are encouraged to help in business development.
 
 User:
 
@@ -154,7 +158,7 @@ a.	AES has a Marketing Manual and a nearly-completed Employee Manual, but no Pol
 b.	In this case, deciding logical propositions for the business processes should be coordinated through the Marketing Director at AES regarding any updates to the website.
 
 ## Business operational constraints
-a.	Conditions to be imposed are filtering and recording new applicants in real-time, storing their answers in a secure software platform, work in coordination with the existing system processes and structure, and every occurrence of the process should be monitored and recorded by the Marketing Department.
+a.	Conditions to be imposed are filtering and recording new applicants in real-time, storing their answers in a secure software platform, working in coordination with the existing system processes and structure, and every occurrence of the process should be monitored and recorded by the Marketing Department.
 
 ## Business operational modes
 a.	The business operation should be able to proceed independently and securely. The product should allow our staff to check in periodically for responses. The page should be able to receive any amount of applicants at any given time and support significant traffic.
@@ -179,7 +183,7 @@ The proposed system is an update to the website that will update the career and 
 
 ### modes of system operation;
 
-The company is a firm that makes projects and produces products in the form of structural blueprints and consultations. Their business models is development and consultation services. 
+The company is a firm that makes projects and produces products in the form of structural blueprints and consultations. Their business models are development and consultation services. 
 
 The software product's mode will be marketing and user service.
 
@@ -229,6 +233,7 @@ The project implementation should take no more than a month and should be finish
 
 ## Acronyms and abbreviations
 AES - Atlantic Engineering Services
+SE - Structural Engineer
 
 # Wire Frames
 
@@ -238,6 +243,12 @@ AES - Atlantic Engineering Services
 
 # Sample Business Analysis Questions
 
-How many simultaneous users do you expect on average?
+* How many simultaneous users do you expect on average?
 
+* Are there any more features that need to be added?
 
+* What type of questions should be on the applications?
+
+* What would you do after you met the number of employees you need?
+
+* Is there anything I haven't asked you about that we should discuss?
