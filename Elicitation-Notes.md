@@ -15,8 +15,6 @@
 * Other techniques: other methods that range from analyzing similar work done or a competitor to data mining or looking through databases for information.
 
 ## Examples of Stakeholders
-List and and describe typical examples of software stakeholders. (SWEBOK 2.2)
-
 * Users: represents the group who will use the software
 
 * Customers: represent the target market or the people to sell to for the business in question.
@@ -28,18 +26,15 @@ List and and describe typical examples of software stakeholders. (SWEBOK 2.2)
 * Software engineers: The designers of the requirements of the system who decides on the requirements, how to edit them, and manage them.
 
 ## Identifying stakeholders
-Describe how you can go about identifying stakeholders involved with software engineering projects.
 
 * Elicitating the business's hierarchal structure and description of customers and clients.
 ## Sources
-Identify and describe in your own words all of the bulleted sources from which requirements can be elicited in general. (SWEBOK 3.1)
-Optionally, add a heading 2 for any other reading followed by notes from the reading related to sources.
 
 * Goals: The motivation for the software could be vaguely formulated. Pay attention to assessing the value and cost of the goals such as feasibility. 
 
 * Domain knowledge: background knowledge of the application domain. Use ontological methods with diagrams.
 
-* Stakeholders: Be careful on not to focus on one stakeholder group too much. Be sure to get many different viewpoints from different stakeholder groups.
+* Stakeholders: Be careful not to focus on one stakeholder group too much. Be sure to get many different viewpoints from different stakeholder groups.
 
 * Business rules: the regulations and policies that define and constrain the structure or behavior of the business itself. EX: “A student cannot register in next semester’s courses if there remain some unpaid tuition fees”
 
