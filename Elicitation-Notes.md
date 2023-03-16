@@ -28,9 +28,9 @@
 ## Identifying stakeholders
 
 * Elicitating the business's hierarchal structure and description of customers and clients.
-## Sources
 
 Link to User Characteristics: https://github.com/CEN-3073-KK/AES-Structural-Engineering/wiki/User-Characteristics
+## Sources
 
 * Goals: The motivation for the software could be vaguely formulated. Pay attention to assessing the value and cost of the goals such as feasibility. 
 
