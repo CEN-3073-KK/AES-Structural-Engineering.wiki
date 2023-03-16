@@ -25,8 +25,6 @@ User:
 ![image](https://user-images.githubusercontent.com/73184531/225466061-86646fb0-3298-48f1-83da-ebcd7299bcc6.png)
 
 ## User Characteristics
-* Describe general characteristics of the intended groups of users of your software including characteristics that may influence usabilities, such as educational level, experience, disabilities, and technical expertise.
-
 The intended group of users are prospective employees who want to send an online application or wish to learn more about the company and open positions.
 
 The education level and experience of a prospective employee is someone who could have a BA or MA in civil, structural, or architectural engineering, a BA or MA in a business or marketing-related degree, A BA or MA in an architectural-related degree, and experience in drafting or using drafting software.
@@ -54,18 +52,52 @@ Interviews of multiple stakeholders.
 
 * What makes your work so interesting? - U
 
-Prototypes.
+* What would make you hire a worker instantly? - C-suite
 
-* Look ahead to the Mockup and Prototype assignments. 
+* What information about a worker would want to know? C-suite
 
-* Plan what you will use to make your prototype and how you will use it to elicit requirements 
+Mock-up.
+
+For the website, I will design the wireframe mockup with draw.io or PowerPoint and ms.paint
+
+I will show the wireframes mock-up to the targeted users and elicit feedback.
+
+I will specifically ask about readability and what they need to see to make a decision as to whether or not apply to the company.
+
+I will store the names and contact of the person and sort the feedback based on the demographic and user type of the targeted user
+
+Then I will show the feedback to the product manager or product owner.
+
+For the email mock-up, I will gather the C-suite and elicit questions on what they look for when they hire.
+
+Then I will show them the mockup to elicit feedback and ask the same question again.
+
+I will store the names, information, and demographics, answers, and feedback and sort based on the demographic and answers.
+
+***
+Prototype.
 
 
+For the website, The prototype would be shown to a random group of targeted users from the document of the feedback from the mock-ups, elicitation one by one then once in a group to elicit better feedback.
 
+Store the feedback the same way as before, and decide to move the prototype to the product manager.
 
+The prototype would be shown to the product manager to elicit further feedback.
 
-User stories. Look ahead to the User stories assignment.
+If the product manager agrees to move up the prototype to the C-suite or product owners. Then I will show the feedback of the users, the product manager, and the prototype to the C-suite to elicit the absolute best feedback from the C-suite due to the extra context from the previous feedback.
+
+For the email system, I will demonstrate the system to the product manager, and have the person decide on whether I move the prototype to the C-Suite. Then I will demonstrate the system to the C-suite and show their previous elicitations and feedback along with the product-manager's for the best context.
+
+User stories.
 
 * Plan how you will gather, form, and document user stories.
 
+For the website, I will gather targeted users from various demographics.
 
+Ask them what they need to make a knowledgeable choice on whether or not to apply to a company. This would be in the form of... "As a X, I want to know if the company has/is/or does X so I can apply."
+
+Show the current website to them, then as the same question as well as ask whether or not they saw it on the website.
+
+For the application results email, I would gather the C-suite and elicit what they are looking for when they are hiring applicants.
+
+It will take the form, "For X position, the quality of worker I am looking for is X."
