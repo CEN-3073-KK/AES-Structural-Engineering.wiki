@@ -37,12 +37,12 @@ Optionally, add a heading 2 for any other reading followed by notes from the rea
 
 * Goals: The motivation for the software could be vaguely formulated. Pay attention to assessing the value and cost of the goals such as feasibility. 
 
-* Domain knowledge: 
+* Domain knowledge: background knowledge of the application domain. Use ontological methods with diagrams.
 
-* Stakeholders:
+* Stakeholders: Be careful on not to focus on one stakeholder group too much. Be sure to get many different viewpoints from different stakeholder groups.
 
-* Business rules:
+* Business rules: the regulations and policies that define and constrain the structure or behavior of the business itself. EX: “A student cannot register in next semester’s courses if there remain some unpaid tuition fees”
 
-* The operational environment:
+* The operational environment: The environment where the software would be executed. The goal is to see any constraints needed to add due to the business environment. Seek these out (but be careful!) because they affect the software feasibility, cost, and restrictions on design choices. Understand the business environment!
 
-* The organizational environment:
+* The organizational environment: The business process the software will support. Be careful to not complicate the process further or add an unplanned change to the process. Understand the process!
